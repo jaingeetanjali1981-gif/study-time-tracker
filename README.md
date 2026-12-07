@@ -1,4 +1,4 @@
- HEAD
+
 
 # study-time-tracker
 
